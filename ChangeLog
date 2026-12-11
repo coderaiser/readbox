@@ -1,3 +1,10 @@
+2026.12.11, v4.0.1
+
+feature:
+- 09b4f21 readbox: pullout v6.1.0
+- 240351b readbox: eslint-plugin-putout v32.0.0
+- a5fefc0 readbox: @cloudcmd/dropbox v6.0.0
+
 2026.11.25, v4.0.0
 
 feature:
