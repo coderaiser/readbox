@@ -1,7 +1,7 @@
 import {test, stub} from 'supertape';
 import stringToStream from 'string-to-stream';
 import {tryToCatch} from 'try-to-catch';
-import pullout from 'pullout';
+import {pullout} from 'pullout';
 import {readbox} from '../lib/readbox.js';
 
 const stringify = (json) => JSON.stringify(json, null, 4);
