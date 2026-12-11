@@ -21,7 +21,7 @@
     "fix:lint": "madrun fix:lint"
   },
   "dependencies": {
-    "@cloudcmd/dropbox": "^5.0.2",
+    "@cloudcmd/dropbox": "^6.0.0",
     "dropboxify": "^4.0.0",
     "squad": "^3.0.0",
     "string-to-stream": "^3.0.1",
